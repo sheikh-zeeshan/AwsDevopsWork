@@ -1,0 +1,117 @@
+----------------------
+sudo -i -> switch from ubuntu user to root user
+
+adduser is locked
+ps aux | grep -E "adduser|useradd|passwd|apt|dpkg"
+ps -ef | grep adduser
+sudo kill -9 PID
+
+check where user created => cat /etc/passwd
+                            grep <userName> /etc/passwd
+
+sudo addgroup cloudadmin
+cat /etc/group
+
+add user to group
+sudo usermod -aG cloudgroup username
+
+check user groups
+id userName
+groups userName
+
+change ownership of files or directoies
+
+sudo chown USERNAMe file.txt  -> user ownership is switched
+
+sudo chown USERNAMe mydir -> owner ship change
+
+sudo chown userName:groupName myDir -> change group ownership
+
+sudo usermod -aG sudo USERNAME -> assign sudo group
+
+add permission
+
+sudo chmod u-rwx file.txt
+sudo chmod g-rwx file.txt
+sudo chmod g+rw file.txt
+
+
+removing user from group -> sudo gpasswd -d umair sudo
+
+sudo userdel umair
+sudo groupdel groupname
+
+rwx
+421 =7
+
+chmod 644 file.txt
+
+chmod -x file.txt
+
+----------
+
+mkdir -p ~/backup/{a,b,c,d}
+
+gzip <file path>
+gzip -d <file path>
+
+zip -r ./backup/fullback.zip ./backup/log1.txt ./backup/app/env.conf
+./backup/docs
+
+unzip ./backup/fullback.zip -d ./backup-assig/restored
+
+
+------------
+tar archiving commands
+        tar -cvf ./backuo/mytar.tar ./backup/dir1 ./backup/dir2
+
+        tar -xvf ./backup/mytar.tar -C ./backup/rawExtracted
+
+
+archiving -> multiple file into 0ne
+compression -> size reduction
+
+
+soft and hard links
+        hard link -> direct reference to physical data on disk
+        soft kink -> short cut
+
+->softlink : ln -s ./cloudx/configs/nginx.conf ./cloudx/dev-env/nginx.conf
+=====================
+
+system diagonistics>
+
+uname -a
+uptime
+free -h     => memory
+df -h       => disk space
+
+top => cpu usage - real time
+
+htop => cpu usage with details- real time 
+
+ps aux | grep ssh
+
+sleep 100 & -> backgorund sleep
+
+vmstat => memory usage and cpu usage
+
+vmstat 1 5 every 1 second 5 times
+
+dpkg -l -> list packages
+
+dpkg -l | grep nginx
+
+
+
+======
+
+
+
+
+
+
+
+
+
+

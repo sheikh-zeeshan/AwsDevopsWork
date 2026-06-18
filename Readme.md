@@ -43,3 +43,11 @@ Create a new branch -> git checkout -b dev
 add and commit in it -> git push -u origin dev
 
 merge branch in main
+
+
+delete branch -->
+git push origin --delete <branch_name>
+git branch -d <branch_name>
+
+
+git fetch --prune --> cleanup tracking references
