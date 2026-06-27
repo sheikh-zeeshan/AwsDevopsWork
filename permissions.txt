@@ -103,15 +103,7 @@ dpkg -l -> list packages
 dpkg -l | grep nginx
 
 
+lsblk -> list the disks and paritions
 
 ======
-
-
-
-
-
-
-
-
-
 
